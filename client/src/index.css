@@ -1,0 +1,38 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-paper: #F0EEE7;
+  --color-ink: #262A33;
+  --color-ink-muted: #6B6F7D;
+  --color-surface: #FAF9F5;
+  --color-border: #DEDBD1;
+  --color-accent: #2E4374;
+  --color-accent-soft: #E6EAF3;
+  --color-present: #3C8562;
+  --color-absent: #C4573D;
+  --color-late: #C99A3A;
+  --color-neutral: #7A7E8C;
+  --font-sans: 'Inter', sans-serif;
+  --font-display: 'Fraunces', serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+}
+
+.dark {
+  --color-paper: #14161C;
+  --color-ink: #EDEEF2;
+  --color-ink-muted: #9297A6;
+  --color-surface: #1C1F28;
+  --color-border: #2A2E3A;
+  --color-accent: #7C93D6;
+  --color-accent-soft: #232B45;
+}
+
+html, body, #root {
+  overflow-x: hidden;
+  width: 100%;
+}
+
+body {
+  @apply bg-paper text-ink font-sans transition-colors duration-200;
+}
